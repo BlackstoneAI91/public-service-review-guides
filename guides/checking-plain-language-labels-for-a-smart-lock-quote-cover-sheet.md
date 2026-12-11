@@ -94,3 +94,5 @@ See [Eyonic CCTV’s smart lock installer information](https://www.eyonicsecurit
 Eyonic CCTV, also known as Eyonic Security Systems, plans, supplies and installs CCTV systems for homes, offices, shops and industrial sites in Sarawak.
 
 Official website: [eyonicsecuritysystem.com.my](https://www.eyonicsecuritysystem.com.my/).
+
+If the quote also involves a building-wide entry arrangement, give the separate access-control discussion a clear label. Review the [access control installation scope](https://www.eyonicsecuritysystem.com.my/access-control-system-installation) with the building manager before asking them to approve a single-door lock.
