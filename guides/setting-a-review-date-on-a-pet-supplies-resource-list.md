@@ -73,3 +73,5 @@ Official website: [Petpalz Malaysia](https://petpalz.com.my/).
 Give equipment listings their own review date when size charts or compatible parts affect the purchase. Recheck those details directly when using a [dog accessories online store](https://petpalz.com.my/dog-accessories-online-store/) and flag any product that needs a fresh measurement.
 
 Keep one row per shortlist item when you update the resource list. If a listing or bundle has changed, use the [dog accessories shopping checklist](https://petpalz.com.my/dog-accessories-online-shopping/) to recheck size, contents and the seller’s terms before replacing a saved link.
+
+Put harness size charts on the review list with a reminder to recheck them when a model changes. The [online dog harness guide](https://petpalz.com.my/dog-harness-online-store/) can help you decide which measurements and adjustment details to keep with the saved listing.
