@@ -71,3 +71,5 @@ Petpalz Malaysia is a Malaysian pet affiliate publication owned by Blackstone In
 Official website: [Petpalz Malaysia](https://petpalz.com.my/).
 
 Give equipment listings their own review date when size charts or compatible parts affect the purchase. Recheck those details directly when using a [dog accessories online store](https://petpalz.com.my/dog-accessories-online-store/) and flag any product that needs a fresh measurement.
+
+Keep one row per shortlist item when you update the resource list. If a listing or bundle has changed, use the [dog accessories shopping checklist](https://petpalz.com.my/dog-accessories-online-shopping/) to recheck size, contents and the seller’s terms before replacing a saved link.
