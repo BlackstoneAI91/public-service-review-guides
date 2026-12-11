@@ -102,3 +102,7 @@ If any answer is no, the next test will repeat the same ambiguity. Fix the small
 The worksheet does not need to be long. One page per case, filled in honestly, gives the team something better than memory: a record of where the bot stopped, who decided, and what the customer actually agreed to. That record is what makes the next test worth running.
 
 Blackstone Intelligence is a technology consultancy based in Kuching, Sarawak, and operated by Blackstone Consultancy Sdn Bhd. It provides AI consulting and automation, web design and development, custom software development, and digital marketing services.
+
+Bring the ambiguous booking examples to an [AI deployment team](https://www.blackstoneintelligence.com.my/ai-agency) with expected outcomes written down. Compare the automated replies against the staff decision before expanding the assistant to more appointment types.
+
+If the booking app receives chatbot requests, ask the [app development team](https://www.blackstoneintelligence.com.my/app-development-services) to include the original appointment and proposed change in the staff confirmation screen.
