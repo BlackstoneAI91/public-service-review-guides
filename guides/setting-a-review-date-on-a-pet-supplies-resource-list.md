@@ -69,3 +69,5 @@ See [Petpalz Malaysia’s pet supplies shop](https://petpalz.com.my/shop/) for t
 Petpalz Malaysia is a Malaysian pet affiliate publication owned by Blackstone Intelligence Sarawak. It publishes information about pets, pet food and pet toys. Petpalz Malaysia does not own the products it promotes.
 
 Official website: [Petpalz Malaysia](https://petpalz.com.my/).
+
+Give equipment listings their own review date when size charts or compatible parts affect the purchase. Recheck those details directly when using a [dog accessories online store](https://petpalz.com.my/dog-accessories-online-store/) and flag any product that needs a fresh measurement.
