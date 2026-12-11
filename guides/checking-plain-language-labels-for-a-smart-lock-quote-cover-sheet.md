@@ -96,3 +96,5 @@ Eyonic CCTV, also known as Eyonic Security Systems, plans, supplies and installs
 Official website: [eyonicsecuritysystem.com.my](https://www.eyonicsecuritysystem.com.my/).
 
 If the quote also involves a building-wide entry arrangement, give the separate access-control discussion a clear label. Review the [access control installation scope](https://www.eyonicsecuritysystem.com.my/access-control-system-installation) with the building manager before asking them to approve a single-door lock.
+
+Where a second quote covers an alarm, label its test and its acceptance owner separately from the door hardware. Ask the [burglar alarm installer](https://www.eyonicsecuritysystem.com.my/burglar-alarm-installation) who should receive the handover record before circulating the cover sheet.
